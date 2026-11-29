@@ -65,10 +65,6 @@ The dashboard provides insights into mobile phone sales performance across diffe
 - Data Visualization
 - Interactive Dashboard Development
 
-**Dashboard Preview**
-
-![Mobile Sales Dashboard](Screenshots/dashboard_overview.png)
-
 **Author**
 
 Akansha Agarwal
