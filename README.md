@@ -50,10 +50,6 @@ The dashboard provides insights into mobile phone sales performance across diffe
 - Interactive Reporting
 - Data Analysis
 
-**Dashboard Preview**
-
-![Mobile Sales Dashboard](Screenshots/dashboard_overview.png)
-
 **Project Structure**
 
 - Dashboard: Power BI dashboard file.
@@ -69,14 +65,19 @@ The dashboard provides insights into mobile phone sales performance across diffe
 - Data Visualization
 - Interactive Dashboard Development
 
-**Project Files**
+**📁 Project Files**
 
-- Power BI File: `Dashboard/Mobile_Sales_Dashboard.pbix`
-- Dataset: `Dataset/mobile_sales_data.xlsx`
-- PDF Report: `Reports/Mobile_Sales_Report.pdf`
+Download Power BI Dashboard
 
-**Live Dashboard**
-[View Interactive Power BI Dashboard](ADD_YOUR_POWER_BI_LINK_HERE)
+Download Dataset
+
+Download PDF Report
+
+📷 Dashboard Preview
+
+**🔗 Live Dashboard**
+
+View Interactive Power BI Dashboard
 
 **Author**
 
